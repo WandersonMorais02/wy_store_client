@@ -1,0 +1,146 @@
+/* ================= PAGE ================= */
+.favoritesPage {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* ================= STATES ================= */
+.loading {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.empty {
+  margin-top: 60px;
+  text-align: center;
+  color: #666;
+}
+
+.empty svg {
+  margin-bottom: 8px;
+}
+
+/* ================= LIST ================= */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ================= ITEM ================= */
+.item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.item:hover {
+  background: #fafafa;
+}
+
+/* ================= IMAGE ================= */
+.item img {
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ================= INFO ================= */
+.info {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.info span {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #000;
+}
+
+/* ================= ACTIONS ================= */
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Add carrinho */
+.cart {
+  background: #ffcc00;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart:hover {
+  background: #f2c200;
+}
+
+/* Remover */
+.remove {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.remove:hover {
+  background: #ffecec;
+}
+
+/* ================= DESKTOP ================= */
+@media (min-width: 768px) {
+  .item img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .cart {
+    font-size: 0.85rem;
+    padding: 10px 14px;
+  }
+}

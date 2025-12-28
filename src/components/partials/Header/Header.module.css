@@ -1,0 +1,196 @@
+/* ================= RESET / SEGURANÇA ================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Bloqueia scroll quando modal aberto */
+body.modalOpen {
+  overflow: hidden;
+  height: 100vh;
+  touch-action: none;
+}
+
+/* ================= HEADER ================= */
+.header {
+  background: #ffcc00;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+/* ================= TOP BAR ================= */
+.topBar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.profileBtn {
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 14px;
+
+  display: flex;
+  gap: 6px;
+  align-items: center;
+
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= DESKTOP MENU ================= */
+.desktopMenu {
+  display: none;
+  background: #ffd633;
+  justify-content: center;
+  gap: 32px;
+  padding: 10px;
+}
+
+.desktopMenu button {
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 8px;
+  transition: background 0.25s ease;
+}
+
+.desktopMenu .active {
+  background: rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 2000;
+  display: flex;
+  overflow: hidden;
+}
+
+/* ================= DRAWER ================= */
+.mobileDrawer {
+  background: #fff;
+  width: 80%;
+  max-width: 320px;
+  height: 100%;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  overflow-y: auto;
+  animation: slideIn 0.3s ease forwards;
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.mobileDrawer button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #f5f5f5;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* ================= LOGOUT ================= */
+.logout {
+  background: #ff4d4d !important;
+  color: #fff;
+  margin-top: auto;
+  position: sticky;
+  bottom: 20px;
+}
+
+.login {
+  background: #007bff !important;
+  color: #fff;
+  margin-top: auto;
+  position: sticky;
+  bottom: 20px;
+}
+
+/* ================= MOBILE MENU ================= */
+.mobileMenu {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background: #fff;
+  border-top: 1px solid #ddd;
+
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0;
+  z-index: 999;
+}
+
+.mobileMenu button {
+  background: none;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.mobileMenu .active {
+  background: rgba(255, 204, 0, 0.2);
+  color: #ffcc00;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (min-width: 900px) {
+  .desktopMenu {
+    display: flex;
+  }
+
+  .mobileMenu {
+    display: none;
+  }
+}

@@ -1,0 +1,37 @@
+/* Estilo do carregamento */
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+    gap: 20px;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ccc;
+    border-top: 6px solid #3498db;
+    /* cor da animação */
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Texto opcional */
+.loadingContainer p {
+    font-size: 1.2rem;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

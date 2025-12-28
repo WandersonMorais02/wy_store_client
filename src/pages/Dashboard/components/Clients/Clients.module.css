@@ -1,0 +1,131 @@
+.userList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.userCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.userInfo strong {
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.userInfo span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.userActions {
+  display: flex;
+  gap: 8px;
+}
+
+.editBtn, .deleteBtn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.editBtn {
+  background: #ffcc00;
+  color: #1a1a1a;
+}
+
+.editBtn:hover {
+  background: #e6b800;
+}
+
+.deleteBtn {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.deleteBtn:hover {
+  background: #c0392b;
+}
+
+.passwordBtn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 4px;
+  transition: background 0.2s;
+}
+
+.passwordBtn:hover {
+  background-color: #0056b3;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  color: #1a1a1a;
+  transition: background 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination .activePage {
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+}
+
+.totalItems {
+  font-weight: 500;
+  margin-right: 12px;
+}
+
+/* Para mobile, permitir scroll horizontal na paginação */
+@media (max-width: 480px) {
+  .pagination {
+    gap: 4px;
+  }
+  .pagination button {
+    padding: 5px 8px;
+    font-size: 0.85rem;
+  }
+}
+

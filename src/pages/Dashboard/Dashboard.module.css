@@ -1,0 +1,170 @@
+/* Compensa o header fixo */
+.wrapper {
+  padding-top: 65px;
+  height: 100vh;
+  display: flex;
+  position: relative;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 240px;
+  background: #1a1a1a;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.sidebarTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #ffcc00;
+}
+
+.sidebarNav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebarButton {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #eaeaea;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sidebarButton:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebarActive {
+  background: #ffcc00;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+/* ========== MAIN ========== */
+.main {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 24px;
+  overflow-y: auto;
+  position: relative;
+}
+
+/* ========== HAMBURGER ========== */
+.hamburger {
+  position: relative;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 26px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 16px;
+  /* z-index: 9999; */
+}
+
+.hamburger span {
+  position: relative;
+  height: 3px;
+  width: 8px;
+  margin: 1px;
+  padding: 3px 15px;
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+
+/* ========== TOP TABS ========== */
+.topTabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.topTab {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.topTabActive {
+  background: #1a1a1a;
+  color: #ffcc00;
+}
+
+/* ========== ACTIONS ========== */
+.actionsBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.createButton {
+  padding: 8px 16px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ========== CONTENT ========== */
+.content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  min-height: 300px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* ========== OVERLAY MOBILE ========== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1999;
+}
+
+/* ========== RESPONSIVO ========== */
+@media (max-width: 900px) {
+  .hamburger {
+    display: flex;
+    z-index: 10;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 80%;
+    max-width: 300px;
+    height: 100%;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 9999;
+  }
+
+  .sidebar.show {
+    transform: translateX(0);
+  }
+
+  .wrapper {
+    padding-top: 72px;
+  }
+}
